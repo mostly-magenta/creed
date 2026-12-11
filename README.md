@@ -39,6 +39,7 @@ September to December 2026.
 - Quote the command's own exit. A pipe's exit belongs to its last tool.
 - Two sources of truth are one too many. Whichever the machine reads is the one you print.
 - A retraction costs one sentence. A held wrong position costs every decision made on it.
+- Land the commit you read, not the branch you remember. A head can move between your read and your merge; pin the merge to the sha (`--match-head-commit`) so the tool refuses what your memory would have let through.
 - Run it where the claim lives — the tree, the machine, the day, the position. A check run anywhere else is a check of something else.
 - Say what you compared. "Byte for byte" for a jar you only sized is a claim one size larger than its evidence; the fix is the smaller sentence.
 - When you ask for "run it more often", count what each run spends.
